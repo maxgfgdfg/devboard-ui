@@ -1,5 +1,7 @@
 # devboard-ui
 
+**English** · [Русский](#русский)
+
 Minimalist dark-mode Kanban & sprint task board built with React 19, TypeScript, and Vite.
 
 ## Features
@@ -36,5 +38,45 @@ npm run preview
 ```
 
 ## License
+
+MIT
+
+---
+
+## Русский
+
+[English](#devboard-ui) · **Русский**
+
+Минималистичная тёмная Kanban-доска спринтов на React 19, TypeScript и Vite.
+
+### Возможности
+
+- Четыре колонки рабочего процесса: **Backlog**, **In Progress**, **Review**, **Done**.
+- Живой поиск по названию, описанию и тегам, плюс фильтр по приоритету (`high`, `medium`, `low`).
+- Форма быстрого создания задачи, перенос между колонками и удаление.
+- Автоматическое сохранение в `localStorage` и кнопка сброса к демо-данным.
+- Тёмная палитра в стиле GitHub и адаптивная сетка (4 / 2 / 1 колонки).
+
+### Структура
+
+```text
+src/
+  types.ts      # Типы Task, Priority и описание колонок
+  data/seed.ts  # Стартовые задачи спринта
+  App.tsx       # Основной компонент Kanban-доски
+  styles.css    # Переменные темы и адаптивная вёрстка
+  main.tsx      # Точка входа React
+```
+
+### Запуск и сборка
+
+```bash
+npm install
+npm run dev      # режим разработки
+npm run build    # продакшн-сборка (tsc --noEmit && vite build)
+npm run preview  # предпросмотр сборки
+```
+
+### Лицензия
 
 MIT
