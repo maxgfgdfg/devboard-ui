@@ -1,0 +1,58 @@
+import type { Task } from '../types.ts';
+
+export const SEED_TASKS: Task[] = [
+  {
+    id: 't-101',
+    title: 'Design rate-limiter middleware',
+    description: 'Token bucket limiter with Redis backend and clean Retry-After headers.',
+    column: 'backlog',
+    priority: 'high',
+    tag: 'backend',
+    createdAt: '2026-12-20T09:00:00Z',
+  },
+  {
+    id: 't-102',
+    title: 'Add OpenAPI schema export',
+    description: 'Auto-generate Swagger spec from typed route contracts during CI.',
+    column: 'backlog',
+    priority: 'medium',
+    tag: 'docs',
+    createdAt: '2026-12-21T11:30:00Z',
+  },
+  {
+    id: 't-103',
+    title: 'Implement monitor retry backoff',
+    description: 'Reduce false alerts in pulse-api by confirming failures across 2 retries.',
+    column: 'in_progress',
+    priority: 'high',
+    tag: 'api',
+    createdAt: '2026-12-22T14:15:00Z',
+  },
+  {
+    id: 't-104',
+    title: 'Keyboard navigation shortcuts',
+    description: 'Allow quick task creation and column switching with single-key bindings.',
+    column: 'in_progress',
+    priority: 'low',
+    tag: 'ui',
+    createdAt: '2026-12-23T08:45:00Z',
+  },
+  {
+    id: 't-105',
+    title: 'Strict mode flag for envguard-cli',
+    description: 'Fail CI builds when undocumented keys leak into production .env files.',
+    column: 'review',
+    priority: 'medium',
+    tag: 'cli',
+    createdAt: '2026-12-23T17:20:00Z',
+  },
+  {
+    id: 't-106',
+    title: 'Ship dark-theme GitHub profile',
+    description: 'Custom SVG header banner and unified shields.io tech stack matrix.',
+    column: 'done',
+    priority: 'low',
+    tag: 'design',
+    createdAt: '2026-12-24T19:00:00Z',
+  },
+];
