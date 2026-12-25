@@ -2,15 +2,15 @@
 
 **English** · [Русский](#русский)
 
-Minimalist dark-mode Kanban & sprint task board built with React 19, TypeScript, and Vite.
+Dark-mode Kanban board for sprint tasks, built with React 19, TypeScript, and Vite.
 
 ## Features
 
-- Four workflow columns: **Backlog**, **In Progress**, **Review**, **Done**.
+- Four workflow columns: Backlog, In Progress, Review, and Done.
 - Live search across title, description, and tags, plus priority filtering (`high`, `medium`, `low`).
 - Inline task creation form, column movement controls, and deletion.
 - Automatic `localStorage` persistence with one-click demo data reset.
-- GitHub-inspired dark palette and responsive grid layout (4 / 2 / 1 columns).
+- Dark palette and responsive grid layout (4, 2, or 1 columns).
 
 ## Structure
 
@@ -47,15 +47,15 @@ MIT
 
 [English](#devboard-ui) · **Русский**
 
-Минималистичная тёмная Kanban-доска спринтов на React 19, TypeScript и Vite.
+Тёмная Kanban-доска для спринтов на React 19, TypeScript и Vite.
 
 ### Возможности
 
-- Четыре колонки рабочего процесса: **Backlog**, **In Progress**, **Review**, **Done**.
+- Четыре колонки: Backlog, In Progress, Review и Done.
 - Живой поиск по названию, описанию и тегам, плюс фильтр по приоритету (`high`, `medium`, `low`).
 - Форма быстрого создания задачи, перенос между колонками и удаление.
 - Автоматическое сохранение в `localStorage` и кнопка сброса к демо-данным.
-- Тёмная палитра в стиле GitHub и адаптивная сетка (4 / 2 / 1 колонки).
+- Тёмная палитра и адаптивная сетка (4, 2 или 1 колонка).
 
 ### Структура
 
